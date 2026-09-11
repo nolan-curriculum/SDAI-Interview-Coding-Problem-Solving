@@ -1,8 +1,8 @@
-# Short Interview Questions
+# Short Interview Questions — 10 Questions
 
 **TA instruction:** Ask the question first, let students attempt it, and only then discuss the answer.
 
-Use https://markdownlivepreview.dev/ to show student question in markdown format
+Use **https://markdownlivepreview.dev/** to show student question in markdown format
 ---
 
 ### 1. Guess the Output — Async JavaScript
